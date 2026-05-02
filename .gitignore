@@ -1,0 +1,19 @@
+/target/
+**/target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.ipr
+*.iws
+.idea/
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+out/
